@@ -2,6 +2,10 @@
 
 Projeto de análise de dados voltado à eficiência operacional e à satisfação do cliente em uma operação de Customer Experience (CX), utilizando dados simulados.
 
+## Dashboard
+
+![CX Analytics](dashboard.png)
+
 ## Objetivo
 Identificar gargalos operacionais e oportunidades de melhoria na experiência do cliente.
 
